@@ -1,0 +1,208 @@
+1 <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>-1VirtualFootball</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f6f8;
+      color: #111827;
+    }
+
+    header {
+      background: #071b12;
+      color: white;
+      padding: 22px 18px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 28px;
+    }
+
+    header p {
+      margin-top: 7px;
+      color: #b7e4c7;
+    }
+
+    nav {
+      background: white;
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      padding: 15px;
+      box-shadow: 0 2px 8px #00000015;
+    }
+
+    nav a {
+      color: #111827;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #0b6b3a, #06351f);
+      color: white;
+      padding: 45px 20px;
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      color: #d9fbe5;
+      margin-bottom: 20px;
+    }
+
+    .button {
+      display: inline-block;
+      background: white;
+      color: #075c32;
+      padding: 12px 24px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .section {
+      padding: 25px 18px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .section h2 {
+      margin-bottom: 18px;
+    }
+
+    .match {
+      background: white;
+      border-radius: 15px;
+      padding: 18px;
+      margin-bottom: 14px;
+      box-shadow: 0 3px 12px #00000010;
+    }
+
+    .league {
+      color: #0b6b3a;
+      font-size: 14px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .teams {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: bold;
+      font-size: 17px;
+    }
+
+    .score {
+      font-size: 24px;
+      color: #0b6b3a;
+    }
+
+    .status {
+      text-align: center;
+      margin-top: 10px;
+      color: #6b7280;
+      font-size: 13px;
+    }
+
+    footer {
+      background: #071b12;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 25px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>⚽ -1VirtualFootball</h1>
+    <p>Virtual Football • Live Scores • Matches</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#matches">Matches</a>
+    <a href="#about">About</a>
+  </nav>
+
+  <section class="hero">
+    <h2>Welcome to Virtual Football</h2>
+    <p>Follow virtual football matches and results in one place.</p>
+    <a href="#matches" class="button">View Matches</a>
+  </section>
+
+  <section class="section" id="matches">
+    <h2>🔥 Today's Matches</h2>
+
+    <div class="match">
+      <div class="league">Virtual Premier League</div>
+
+      <div class="teams">
+        <span>Manchester City</span>
+        <span class="score">2 - 1</span>
+        <span>Liverpool</span>
+      </div>
+
+      <div class="status">Full Time</div>
+    </div>
+
+    <div class="match">
+      <div class="league">Virtual Champions League</div>
+
+      <div class="teams">
+        <span>Real Madrid</span>
+        <span class="score">1 - 1</span>
+        <span>Barcelona</span>
+      </div>
+
+      <div class="status">Live</div>
+    </div>
+
+    <div class="match">
+      <div class="league">Virtual League</div>
+
+      <div class="teams">
+        <span>Chelsea</span>
+        <span class="score">3 - 2</span>
+        <span>Arsenal</span>
+      </div>
+
+      <div class="status">Upcoming</div>
+    </div>
+
+  </section>
+
+  <section class="section" id="about">
+    <h2>About -1VirtualFootball</h2>
+    <p>
+      -1VirtualFootball is a virtual football platform where users
+      can follow matches, scores, leagues and results.
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2026 -1VirtualFootball</p>
+    <p>⚽ Football at your fingertips</p>
+  </footer>
+
+</body>
+</html>
